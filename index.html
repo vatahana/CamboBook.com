@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="Style/mystyle.css">
+    <title>CamboBook</title>   
+</head>
+<body>
+    <div class="container">
+        <div class="nav-bg">
+            <div class="navbar">
+                <div class="nav-left">
+                    <img src="../Image/Logo.png" width="140px" style="margin-right: 30px;" alt="">
+                    <nav class="menu">
+                        <a href="#">Home</a>
+                        <a href="Book.html">Book</a>
+                        <a href="#">Collection <i class="fa-solid fa-angle-down"></i></a>
+                        <a href="#">Categories <i class="fa-solid fa-angle-down"></i></a>
+                        <a href="#">Pages <i class="fa-solid fa-angle-down"></i></a>
+                        <a href="Contact.html">Contact</a>
+                    </nav>            
+                </div>                
+    
+                <div class="nav-right">
+                    <div class="shop">
+                        <i class="fa-solid fa-bag-shopping" style="font-size: 22px;"></i>
+                    </div>
+                    <div class="btn-login" onclick="Login()">
+                        <i class="fa-solid fa-user"></i> Login / Register
+                    </div>
+                </div>
+            </div>
+            <div class="content">
+                <div class="box" >
+                    <h1 style="font-size: 50px; font-weight: 100; font-family: montserratEx;">Huge collection <br>of <span style="color: #8095fd;">best books</span></h1>
+                    <p style="font-family: montserratRegular; 
+                              font-size: 22px; width: 95%; 
+                              line-height: 40px; 
+                              color: #636363; 
+                              padding: 40px 0px;">
+                    An online book is a resource in book-like form that is only available to read on the Internet. It differs from the common idea of an e-book.
+                    </p>
+                    <div class="search-btn">
+                        <input type="text" placeholder="Search for books ...">
+                        <button><i class="fa-solid fa-magnifying-glass" style="font-size: 16px; margin-right: 8px;"></i> Search</button>
+                    </div>
+                </div>
+                <div class="box box-left" >
+                    <div class="style-box"></div>
+                    <img src="../Image/layer-slider-model.png" alt="" style="z-index: 100;" width="100%">
+                </div>
+            </div>
+        </div>
+        
+        <div class="type-of-book">
+            <div class="headerOne">
+                <div class="line"></div>
+                <div class="category">Categories</div>
+                <div class="line"></div>
+            </div>
+            <h1 style="font-size: 40px; 
+                       font-family: montserratRegular; 
+                       display: block; 
+                       text-align: center; margin-top: 15px;">Cambo<span style="font-family: montserratEx;">Book Collection</span>
+            </h1>
+            <div class="books">
+                <div class="bbox">
+                    <h2 style="color: white; display: block; text-align: center; font-size: 21px;">Action and Advanture.</h2>
+                    <div class="btn-view">
+                        <div class="view-icon"><i class="fa-solid fa-angle-right" style="font-size: 8px; font-weight: 600;"></i></div>
+                        View collection
+                    </div>
+                    <img src="../Image/460145949_2068943453521812_2805457670362968222_n-removebg-preview.png" alt="" width="100%">
+                </div>
+                <div class="bbox">
+                    <div class="row">
+                        <div class="col">
+                            <h2 style="color: white; display: block; font-size: 21px;">Classics.</h2>
+                            <div class="btn-view" style="width: 50%; margin-bottom: 0px; position: absolute; z-index: 1000;">
+                                <div class="view-icon"><i class="fa-solid fa-angle-right" style="font-size: 8px; font-weight: 600;"></i></div>
+                                View collection
+                            </div>
+                            <img src="../Image/package3-1-768x768-removebg-preview.png" alt="" width="100%" style="position: absolute; bottom: -100px; z-index: 99; right: -80px;">
+                        </div>
+
+                        <div class="col">
+                            <h2 style="color: white; display: block; font-size: 21px; line-height: 30px;">Detective and <br>Mymistery.</h2>
+                            <div class="btn-view" style="position: absolute; z-index: 1000; width: 50%;">
+                                <div class="view-icon"><i class="fa-solid fa-angle-right" style="font-size: 8px; font-weight: 600;"></i></div>
+                                View collection
+                            </div>
+                            <img src="../Image/Detective-book.png" alt="" width="50%" style="position: absolute; bottom: -60px; z-index: 99; right: 10px;">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col">
+                            <h2 style="color: white; display: block; font-size: 21px; line-height: 30px;">Technology and <br>Science fiction</h2>
+                            <div class="btn-view" style="position: absolute; z-index: 1000; width: 37%;">
+                                <div class="view-icon"><i class="fa-solid fa-angle-right" style="font-size: 8px; font-weight: 600;"></i></div>
+                                View collection
+                            </div>
+                            <img src="../Image/Darkweb.png" alt="" width="85%" style="position: absolute; bottom: -60px; z-index: 99;">
+                        </div>
+
+                        <div class="col">
+                            <h2 style="color: black; display: block; font-size: 21px; line-height: 30px;">Biographie<br>s.</h2>
+                            <img src="../Image/Biography-book.png" alt="" width="65%" style="position: absolute; bottom: -60px; z-index: 99;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main">
+            <div class="book-item">
+                <div class="headerOne">
+                    <div class="line"></div>
+                    <div class="category">Best sellers</div>
+                    <div class="line"></div>
+                </div>
+                <h1 style="font-size: 50px; 
+                           font-family: montserratEx; 
+                           display: block; 
+                           text-align: center; 
+                           margin-top: 15px;
+                           margin-bottom: 100px;">This year's top sellers
+                </h1>
+
+                <div class="row">
+                    <div class="col">
+                        <img src="../Image/package4-1-600x600.jpg" alt="" width="100%"><hr>
+                        <p style="margin: 25px 0px; font-size: 21px; font-family: montserratEx; transition: ease-in-out all 0.1s;">Viper in the Window</p>
+                        <div class="rating">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h2>$35</h2>
+                        </div>
+                        <div class="btn-order">
+                            <i class="fa-solid fa-cart-shopping" style="color: white; font-size: 16px;"></i> Add to cart
+                        </div>
+                        <div class="btn-right">
+                            <div class="circle">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <img src="../Image/package7-1-600x600.jpg" alt="" width="100%"><hr>
+                        <p style="margin: 25px 0px; font-size: 21px; font-family: montserratEx; transition: ease-in-out all 0.1s;">Autobiography</p>
+                        <div class="rating">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h2>$20</h2>
+                        </div>
+                        <div class="btn-order">
+                            <i class="fa-solid fa-cart-shopping" style="color: white; font-size: 16px;"></i> Add to cart
+                        </div>
+                        <div class="btn-right">
+                            <div class="circle">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <img src="../Image/package6-1-600x600.jpg" alt="" width="100%"><hr>
+                        <p style="margin: 25px 0px; font-size: 21px; font-family: montserratEx; transition: ease-in-out all 0.1s;">The Cave</p>
+                        <div class="rating">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h2>$18</h2>
+                        </div>
+                        <div class="btn-order">
+                            <i class="fa-solid fa-cart-shopping" style="color: white; font-size: 16px;"></i> Add to cart
+                        </div>
+                        <div class="btn-right">
+                            <div class="circle">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <img src="../Image/package3-1-768x768.jpg" alt="" width="100%"><hr>
+                        <p style="margin: 25px 0px; font-size: 21px; font-family: montserratEx; transition: ease-in-out all 0.1s;">Natural Cosmetic</p>
+                        <div class="rating">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h2>$35</h2>
+                        </div>
+                        <div class="btn-order">
+                            <i class="fa-solid fa-cart-shopping" style="color: white; font-size: 16px;"></i> Add to cart
+                        </div>
+                        <div class="btn-right">
+                            <div class="circle">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col">
+                        <img src="../Image/package2-1-600x600.jpg" alt="" width="100%"><hr>
+                        <p style="margin: 25px 0px; font-size: 21px; font-family: montserratEx; transition: ease-in-out all 0.1s;">The Birth</p>
+                        <div class="rating">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h2>$35</h2>
+                        </div>
+                        <div class="btn-order">
+                            <i class="fa-solid fa-cart-shopping" style="color: white; font-size: 16px;"></i> Add to cart
+                        </div>
+                        <div class="btn-right">
+                            <div class="circle">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <img src="../Image/package5-1-600x600.jpg" alt="" width="100%"><hr>
+                        <p style="margin: 25px 0px; font-size: 21px; font-family: montserratEx; transition: ease-in-out all 0.1s;">The River of XTRA</p>
+                        <div class="rating">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h2>$15</h2>
+                        </div>
+                        <div class="btn-order">
+                            <i class="fa-solid fa-cart-shopping" style="color: white; font-size: 16px;"></i> Add to cart
+                        </div>
+                        <div class="btn-right">
+                            <div class="circle">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <img src="../Image/book-9-768x768.jpg" alt="" width="100%"><hr>
+                        <p style="margin: 25px 0px; font-size: 21px; font-family: montserratEx; transition: ease-in-out all 0.1s;">5 Years</p>
+                        <div class="rating">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h2>$69</h2>
+                        </div>
+                        <div class="btn-order">
+                            <i class="fa-solid fa-cart-shopping" style="color: white; font-size: 16px;"></i> Add to cart
+                        </div>
+                        <div class="btn-right">
+                            <div class="circle">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <img src="../Image/book-10-600x600.jpg" alt="" width="100%"><hr>
+                        <p style="margin: 25px 0px; font-size: 21px; font-family: montserratEx; transition: ease-in-out all 0.1s;">The Lady’s Cross</p>
+                        <div class="rating">
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <h2>$99</h2>
+                        </div>
+                        <div class="btn-order">
+                            <i class="fa-solid fa-cart-shopping" style="color: white; font-size: 16px;"></i> Add to cart
+                        </div>
+                        <div class="btn-right">
+                            <div class="circle">
+                                <i class="fa-solid fa-heart"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-shuffle"></i>
+                            </div>
+                            <div class="circle">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="view-all">View full list</div>
+            </div>
+
+            <div class="customer">
+                <div class="headerOne">
+                    <div class="line"></div>
+                    <div class="category">Best sellers</div>
+                    <div class="line"></div>
+                </div>
+                <h1 style="font-size: 50px; 
+                           font-family: montserratEx; 
+                           display: block; 
+                           text-align: center; 
+                           margin-top: 15px;
+                           margin-bottom: 100px;">What Customer Say
+                </h1>
+                <div class="row">
+                    <div class="col">
+                        <p style="font-family: montserratRegular; font-size: 20px; line-height: 35px; margin-bottom: 20px;">"The very best. Really good. I wish I would have thought of it first. I couldn't have asked for more than this."</p>
+                        <p style="color: #8095fd; font-size: 18px;">Daniel Roosy <span style="font-family: montserratRegular; color: black;">Businessman</span></p>
+                        <div class="profile" style="background-image: url(../Image/testimonial-1.png);"></div>
+                    </div>
+
+                    <div class="col">
+                        <p style="font-family: montserratRegular; font-size: 20px; line-height: 35px; margin-bottom: 20px;">"The very best. Really good. I wish I would have thought of it first. I couldn't have asked for more than this."</p>
+                        <p style="color: #8095fd; font-size: 18px;">Sarah Green <span style="font-family: montserratRegular; color: black;">Teacher</span></p>
+                        <div class="profile" style="background-image: url(../Image/testimonial-2.jpg);"></div>
+                    </div>
+
+                    <div class="col">
+                        <p style="font-family: montserratRegular; font-size: 20px; line-height: 35px; margin-bottom: 20px;">"The very best. Really good. I wish I would have thought of it first. I couldn't have asked for more than this."</p>
+                        <p style="color: #8095fd; font-size: 18px;">Stephan More <span style="font-family: montserratRegular; color: black;">Technician</span></p>
+                        <div class="profile" style="background-image: url(../Image/testimonial-3.jpg);"></div>
+                    </div>
+                </div>
+
+                <div class="purchase">
+                    <div class="category">Special Offered</div>
+                    <h1 style="font-size: 50px; 
+                           font-family: montserratEx; 
+                           display: block; 
+                           text-align: center; 
+                           margin: 40px 0px;
+                           color: white;">Get %20 off for your first order!
+                    </h1>
+                    <p style="font-family: montserratRegular; color: #979797; font-size: 16px; line-height: 30px; margin-bottom: 80px;">An online book is a resource in book-like form that is only available to read on the Internet. <br>It differs from the common idea of an e-book.</p>
+                    <div class="purchase-btn">
+                        <i class="fa-solid fa-bag-shopping"></i> Purchase now
+                    </div>
+                </div>
+            </div>
+
+            <div class="author">
+                <div class="headerOne">
+                    <div class="line"></div>
+                    <div class="category">Authors</div>
+                    <div class="line"></div>
+                </div>
+                <h1 style="font-size: 50px; 
+                           font-family: montserratEx; 
+                           display: block; 
+                           text-align: center; 
+                           margin-top: 15px;
+                           margin-bottom: 100px;">Most Popular Authors
+                </h1>
+
+                <div class="row">
+                    <div class="acol">
+                        <div class="a-profile" style="background-image: url(../Image/team-member-1.jpg);">
+                            <div class="circle">
+                                <img src="../Image/facebook (2).png" alt="" width="40%">
+                            </div>
+
+                            <div class="circle">
+                                <img src="../Image/twitter (2).png" alt="" width="40%">
+                            </div>
+                        </div>
+                        <h3>Adam Grant</h3>
+                        <p style="font-size: 16px; font-family: montserratRegular; margin-top: 10px;">Psychologist</p>
+                    </div>
+
+                    <div class="acol">
+                        <div class="a-profile" style="background-image: url(../Image/team-2.jpg);">
+                            <div class="circle">
+                                <img src="../Image/facebook (2).png" alt="" width="40%">
+                            </div>
+
+                            <div class="circle">
+                                <img src="../Image/instagram (1).png" alt="" width="40%">
+                            </div>
+                        </div>
+                        <h3>Dan Brown</h3>
+                        <p style="font-size: 16px; font-family: montserratRegular; margin-top: 10px;">American author</p>
+                    </div>
+
+                    <div class="acol">
+                        <div class="a-profile" style="background-image: url(../Image/team-3.jpg);">
+                            <div class="circle">
+                                <img src="../Image/facebook (2).png" alt="" width="40%">
+                            </div>
+
+                            <div class="circle">
+                                <img src="../Image/instagram (1).png" alt="" width="40%">
+                            </div>
+                        </div>
+                        <h3>James Patterson</h3>
+                        <p style="font-size: 16px; font-family: montserratRegular; margin-top: 10px;">Psychologist</p>
+                    </div>
+
+                    <div class="acol">
+                        <div class="a-profile" style="background-image: url(../Image/team-4.jpg);">
+                            <div class="circle">
+                                <img src="../Image/skype.png" alt="" width="40%">
+                            </div>
+
+                            <div class="circle">
+                                <img src="../Image/instagram (1).png" alt="" width="40%">
+                            </div>
+                        </div>
+                        <h3>J. K. Rowling</h3>
+                        <p style="font-size: 16px; font-family: montserratRegular; margin-top: 10px;">British author</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subscribe">
+                <div class="bg-sub">
+                    <div class="category">Get Discounts</div>
+                    <h1 style="font-size: 50px; 
+                           font-family: montserratEx; 
+                           display: block; 
+                           text-align: center; 
+                           margin: 20px 0px;
+                           color: white;">Subscribe to newsletter
+                    </h1>
+                    <div class="btn-subscribe">
+                        <input type="text" placeholder="Enter your email ...">
+                        <button><i class="fa-regular fa-envelope"></i> Subscribe</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="bg-footer">
+                    <div class="fcol">
+                        <img src="../Image/Logo-removebg-preview.png" alt="" width="45%">
+                        <p style="margin: 35px 0px; font-family: montserratRegular; line-height: 25px; width: 80%; font-size: 16px;">“Be who you are and say what you feel, because those who mind don't matter, and those who matter don't mind.”</p>
+                        <h4 style="color: #8095fd;">- Bernard M. Baruch</h4>
+                    </div>
+
+                    <div class="fcol">
+                        <h3 style="margin: 16px 0px; margin-bottom: 48px;">Menu</h3>
+                        <p>Home</p>
+                        <p>Books</p>
+                        <p>Collection</p>
+                        <p>Categories</p>
+                        <p>Tags</p>
+                    </div>
+
+                    <div class="fcol">
+                        <h3 style="margin: 16px 0px; margin-bottom: 48px;">Support</h3>
+                        <p>FAQs</p>
+                        <p>Terms & Conditions</p>
+                        <p>Privacy Policy</p>
+                        <p>Request a Book</p>
+                        <p>DMCA Notice</p>
+                    </div>
+
+                    <div class="fcol">
+                        <h3 style="margin: 16px 0px; margin-bottom: 48px;">About us</h3>
+                        <p>About us</p>
+                        <p>Partners</p>
+                        <p>Features</p>
+                        <p>Affiliate</p>
+                        <p>Contact us</p>
+                    </div>
+                    <div class="other">
+                        <div class="g-circle">
+                            <div class="circle">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </div>
+    
+                            <div class="circle">
+                                <i class="fa-brands fa-twitter"></i>
+                            </div>
+    
+                            <div class="circle">
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                        </div>
+                        <p style="color: white; font-family: montserratRegular; font-size: 16px;">© 2025 All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="login-form" id="login">
+            <div class="dark-bg" id="dark-bg"></div>
+            <div class="form animation">
+                <button id="btn-exit"><i class="fa-solid fa-xmark"></i></button>
+                <h2 style="font-family: montserratRegular; margin-bottom: 50px;">Login to website</h2>
+                <form action="" id="form-login">
+                    <div class="username">
+                        <input type="text" id="username" placeholder="Username">
+                    </div>
+
+                    <div class="password">
+                        <input type="password" id="password" placeholder="Password">
+                    </div>
+
+                    <div class="verify">
+                        <input type="password" id="verify" placeholder="Comfirm Password">
+                    </div>
+
+                    <input type="submit" id="btn-submit" value="Login Now">
+                </form>
+                <p>Forgot your password? Get Help</p>
+                <p>Not registered? Create an account</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="Js/js-final.js"></script>
+</body>
+</html>

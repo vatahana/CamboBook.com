@@ -1,0 +1,363 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: montserrat;
+}
+@font-face {
+    font-family: montserrat;
+    src: url('../../Montserrat-Black.ttf');
+}
+@font-face {
+    font-family: montserratEx;
+    src: url('../../Montserrat-ExtraBold.ttf');
+}
+@font-face {
+    font-family: montserratRegular;
+    src: url('../../Montserrat-Regular.ttf');
+}
+.container {
+    width: 100%;
+    height: auto;
+    /* background-color: black; */
+    display: flex;
+    flex-direction: column;
+}
+.nav-bg {
+    height: 260px;
+    position: absolute;
+    right: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    background-color: #f8f8fa;
+}
+.navbar {
+    width: 100%;
+    height: 115px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: transparent;
+    padding-right: 7%;
+}
+.nav-left{
+    width: 73%;
+    height: 115px;
+    background-color: white;
+    border-bottom-right-radius: 70px;
+    display: flex;
+    align-items: center;
+    box-shadow: 8px 5px 10px rgb(230, 230, 230);
+    padding-left: 7%;
+}
+.nav-left .menu a {
+    padding: 0px 18px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #636363;
+    transition: ease-in-out all 0.1s;
+}
+.nav-left .menu a:last-child {
+    color: #8095fd;
+}
+.nav-left .menu a:hover {
+    color: #8095fd;
+}
+.nav-right {
+    /* width: 25%; */
+    display: flex;
+    align-items: center;
+}
+.nav-right .shop {
+    width: 60px;
+    height: 60px;
+    border: 1px solid gray;
+    border-radius: 100%;   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn-login {
+    padding: 20px 30px;
+    border-radius: 50px;
+    background-color: #8095fd;
+    color: white;
+    margin-left: 20px;
+}
+.btn-login:hover {
+    transition: ease-in-out all 0.2s;
+    background-color: black;
+    cursor: pointer;
+}
+.nav-bg .content {
+    /* border: 1px solid black; */
+    width: 100%; 
+    height: 75%;
+    padding-left: 7%;
+    display: flex;
+    padding-top: 85px;
+    /* align-items: center; */
+    justify-content: space-between;
+    padding-right: 7%;
+}
+
+.container .main .book-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.container .main .book-item .circle{
+    width: calc(100% / 3);
+    height: auto;
+    display: flex;
+    align-items: center;
+}
+
+.container .main .book-item .circle .cir {
+    width: 80px;
+    height: 80px;
+    background-color: #8095fd;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+.container .main .book-item .circle .cir i{
+    font-size: 35px;
+    color: white;
+}
+
+.container .main .get-row{
+    margin-top: 100px;
+    position: relative;
+}
+
+.container .main .get-row .user-form {
+    background-color: #8095fd;
+    width: 65%;
+    height: 750px;
+    border-radius: 40px;
+    padding: 50px 40px;
+
+}
+
+.container .main .get-row .user-form .row:first-child {
+    display: flex;
+    margin-top: 60px;
+}
+
+.container .main .get-row .user-form .row {
+    display: flex;
+    margin-top: 35px;
+}
+
+.container .main .get-row .user-form .row .input-style label {
+    font-family: montserratRegular;
+    font-size: 18px;
+    color: #e2e2e2;
+    margin-bottom: -4px;
+    display: block;
+}
+
+.container .main .get-row .user-form .row .input-style input {
+    width: 300px;
+    margin-right: 50px;
+    padding: 13px 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-family: montserratRegular;
+}
+
+.container .main .get-row .user-form .row .input-style textarea {
+    border: none;
+    outline: none;
+    width: 650px; 
+    height: 150px; 
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.container .main .get-row .user-form .btn-ask {
+    padding: 15px 30px;
+    border: none;
+    outline: none;
+    background-color: #27187e;
+    color: white;
+    font-size: 16px;
+    border-radius: 50px;
+    font-family: montserratEx;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.container .main .get-row .user-form .error-handle {
+    padding: 15px;
+    background-color: rgba(255, 0, 0, 0.063);
+    border: 1px solid rgba(255, 0, 0, 0.1);
+    font-family: montserratRegular;
+    color: red;
+    width: 80%;
+    margin-top: 20px;
+}
+
+.container .main .get-row .address {
+    position: absolute;
+    width: 470px;
+    height: 85%;
+    top: 50%;
+    bottom: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 40px;
+    right: -14%;
+    background-image: url(../../Image/Screenshot\ 2025-03-26\ 152431.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.subscribe {
+    height: auto;
+    position: relative;
+    top: 90px;
+    padding: 0px 10%;
+}
+
+.subscribe .bg-sub {
+    height: auto;
+    background-color: #8095fd;
+    border-radius: 40px;
+    text-align: center;
+    padding: 50px 0px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.subscribe .bg-sub .category {
+    background-color: #27187e;
+    border-radius: 50px;
+    padding: 8px 20px;
+    color: white;
+    margin: 0px 20px;
+    font-family: montserratRegular;
+    font-size: 18px;
+    width: 15%;
+}
+
+.subscribe .bg-sub .btn-subscribe {
+    background-color: white;
+    padding-left: 25px;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 100px;
+    margin-top: 50px;
+}
+
+.subscribe .bg-sub .btn-subscribe input {
+    width: 70%;
+    border: none;
+    font-size: 14px;
+    font-family: montserratRegular;
+    outline: none;
+}
+
+.subscribe .bg-sub .btn-subscribe button {
+    padding: 20px 25px;
+    background-color: #8095fd;
+    outline: none;
+    border: none;
+    color: white;
+    margin: 3px;
+    border-radius: 50px;
+    transition: all ease-in-out 0.2s;
+    cursor: pointer;
+}
+
+.subscribe .bg-sub .btn-subscribe button:hover {
+    background-color: black;
+}
+
+.footer {
+    padding: 0px 4%;
+}
+
+.footer .bg-footer {
+    background-color: #f1f2f6;
+    border-radius: 40px;
+    height: 580px;
+    /* position: relative;
+    top: -80px;
+    z-index: -1000; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 8%;
+    margin-bottom: 10px;
+}
+
+.footer .bg-footer .fcol {
+    width: calc(100% / 4);
+    height: 280px;
+    border-right: 1px solid rgb(180, 179, 179);
+    padding: 0px 40px;
+}
+
+.footer .bg-footer .fcol:first-child {
+    padding: 0px;
+}
+
+.footer .bg-footer .fcol p {
+    font-family: montserratRegular; 
+    line-height: 25px; 
+    width: 80%; 
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.footer .other {
+    width: 78%; 
+    height: 80px; 
+    background-color: #8095fd; 
+    position: absolute; 
+    border-top-left-radius: 50px; 
+    border-top-right-radius: 50px; 
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+}
+
+.footer .other .g-circle {
+    display: flex;
+    align-items: center;
+}
+
+.footer .other .circle {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    text-align: center;
+    border-radius: 100px;
+    margin-right: 10px;
+    color: #636363;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-footer {
+    position: absolute;
+    top: 185vh;
+}

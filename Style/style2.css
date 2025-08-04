@@ -1,0 +1,399 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: montserrat;
+}
+@font-face {
+    font-family: montserrat;
+    src: url('../../Montserrat-Black.ttf');
+}
+@font-face {
+    font-family: montserratEx;
+    src: url('../../Montserrat-ExtraBold.ttf');
+}
+@font-face {
+    font-family: montserratRegular;
+    src: url('../../Montserrat-Regular.ttf');
+}
+.container {
+    width: 100%;
+    height: auto;
+    /* background-color: black; */
+    display: flex;
+    flex-direction: column;
+}
+.nav-bg {
+    height: 260px;
+    position: absolute;
+    right: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    background-color: #f8f8fa;
+}
+.navbar {
+    width: 100%;
+    height: 115px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: transparent;
+    padding-right: 7%;
+}
+.nav-left{
+    width: 73%;
+    height: 115px;
+    background-color: white;
+    border-bottom-right-radius: 70px;
+    display: flex;
+    align-items: center;
+    box-shadow: 8px 5px 10px rgb(230, 230, 230);
+    padding-left: 7%;
+}
+.nav-left .menu a {
+    padding: 0px 18px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #636363;
+    transition: ease-in-out all 0.1s;
+}
+.nav-left .menu a:nth-child(2) {
+    color: #8095fd;
+}
+.nav-left .menu a:hover {
+    color: #8095fd;
+}
+.nav-right {
+    /* width: 25%; */
+    display: flex;
+    align-items: center;
+}
+.nav-right .shop {
+    width: 60px;
+    height: 60px;
+    border: 1px solid gray;
+    border-radius: 100%;   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn-login {
+    padding: 20px 30px;
+    border-radius: 50px;
+    background-color: #8095fd;
+    color: white;
+    margin-left: 20px;
+}
+.btn-login:hover {
+    transition: ease-in-out all 0.2s;
+    background-color: black;
+    cursor: pointer;
+}
+.nav-bg .content {
+    /* border: 1px solid black; */
+    width: 100%; 
+    height: 75%;
+    padding-left: 7%;
+    display: flex;
+    padding-top: 85px;
+    /* align-items: center; */
+    justify-content: space-between;
+    padding-right: 7%;
+}
+
+.container .main .book-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container .main .book-item .dropdown .sty {
+    font-family: montserratRegular;
+    border: 1px solid black;
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-right: 5px;
+    cursor: pointer;
+    position: relative;
+}
+
+.container .main .book-item .dropdown .sty i {
+    margin-left: 15px;
+}
+
+.container .main .book-item .dropdown .sty:last-child {
+    margin-right: 0px;
+}
+
+.container .main .book-item .dropdown .sty .down-menu {
+    position: absolute;
+    border: 1px solid black;
+    border-radius: 10px;
+    /* padding: 10px; */
+    left: 0;
+    width: 100%;
+    bottom: -150px;
+    display: none;
+    z-index: 1000;
+    background-color: white;
+}
+
+/* .container .main .book-item .dropdown .sty:hover .down-menu {
+    display: block;
+} */
+
+.container .main .book-item .dropdown .sty .down-menu ul li{
+    list-style-type: none;
+    padding: 10px 10px;
+    font-family: montserratRegular;
+}
+
+.container .main .book-item .dropdown .sty .down-menu ul li:hover{
+    background-color: rgba(128, 128, 128, 0.29);
+}
+
+.container .main .book-item .dropdown .sty .down-menu ul li:first-child{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.container .main .book-item .dropdown .sty .down-menu ul li:last-child{
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.container .main .row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: 100%; 
+    margin-bottom: 60px;
+    margin-top: 60px;
+}
+
+.container .main .row .col {
+    width: calc(100% / 3);
+    border-radius: 40px;
+    height: 550px;
+    margin-right: 25px;
+    background-color: white;
+    box-shadow: 5px 5px 10px #ebeaea;
+    padding: 20px;
+    position: relative;
+    cursor: pointer;
+}
+
+.container .main .row .col:hover .btn-right {
+    display: flex;
+}
+
+.container .main .row .col:hover p {
+    color: #8095fd;
+}
+
+.main .row .col:last-child {
+    margin-right: 0px;
+}
+
+.main .row .col .rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main .row .col .rating .star i {
+    color: #ffbb00;
+}
+
+.main .row .col .btn-order {
+    background-color: #8095fd;
+    border-radius: 50px;
+    width: 70%;
+    padding: 10px 20px;
+    text-align: center;
+    color: white;
+    position: absolute;
+    left: 50%;
+    right: 50%;
+    transform: translate(-50%, -50%);
+    bottom: -36px;
+}
+
+.main .row .col .btn-right {
+    background-color: #8095fd;
+    width: auto;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 50px;
+    padding: 3px;
+    position: absolute;
+    top: 90px;
+    right: 10px;
+}
+
+.main .row .col .btn-right .circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 2px 0px;
+}
+
+.main .row .col .btn-right .circle:hover {
+    background-color: white;
+}
+
+.main .row .col .btn-right .circle:hover i{
+    color: #8095fd;
+}
+
+.main .row .col .btn-right .circle i {
+    color: white;
+}
+
+.subscribe {
+    height: auto;
+    position: relative;
+    top: 90px;
+    padding: 0px 10%;
+}
+
+.subscribe .bg-sub {
+    height: auto;
+    background-color: #8095fd;
+    border-radius: 40px;
+    text-align: center;
+    padding: 50px 0px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.subscribe .bg-sub .category {
+    background-color: #27187e;
+    border-radius: 50px;
+    padding: 8px 20px;
+    color: white;
+    margin: 0px 20px;
+    font-family: montserratRegular;
+    font-size: 18px;
+    width: 15%;
+}
+
+.subscribe .bg-sub .btn-subscribe {
+    background-color: white;
+    padding-left: 25px;
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 100px;
+    margin-top: 50px;
+}
+
+.subscribe .bg-sub .btn-subscribe input {
+    width: 70%;
+    border: none;
+    font-size: 14px;
+    font-family: montserratRegular;
+    outline: none;
+}
+
+.subscribe .bg-sub .btn-subscribe button {
+    padding: 20px 25px;
+    background-color: #8095fd;
+    outline: none;
+    border: none;
+    color: white;
+    margin: 3px;
+    border-radius: 50px;
+    transition: all ease-in-out 0.2s;
+    cursor: pointer;
+}
+
+.subscribe .bg-sub .btn-subscribe button:hover {
+    background-color: black;
+}
+
+.footer {
+    padding: 0px 4%;
+}
+
+.footer .bg-footer {
+    background-color: #f1f2f6;
+    border-radius: 40px;
+    height: 580px;
+    /* position: relative;
+    top: -80px;
+    z-index: -1000; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 8%;
+    margin-bottom: 10px;
+}
+
+.footer .bg-footer .fcol {
+    width: calc(100% / 4);
+    height: 280px;
+    border-right: 1px solid rgb(180, 179, 179);
+    padding: 0px 40px;
+}
+
+.footer .bg-footer .fcol:first-child {
+    padding: 0px;
+}
+
+.footer .bg-footer .fcol p {
+    font-family: montserratRegular; 
+    line-height: 25px; 
+    width: 80%; 
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.footer .other {
+    width: 78%; 
+    height: 80px; 
+    background-color: #8095fd; 
+    position: absolute; 
+    border-top-left-radius: 50px; 
+    border-top-right-radius: 50px; 
+    bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+}
+
+.footer .other .g-circle {
+    display: flex;
+    align-items: center;
+}
+
+.footer .other .circle {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    text-align: center;
+    border-radius: 100px;
+    margin-right: 10px;
+    color: #636363;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-footer {
+    position: absolute;
+    top: 210vh;
+}
